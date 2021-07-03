@@ -1,4 +1,3 @@
-# Getting the script engine instance
 ```java
 // Get the bukkit services manager
 ServicesManager manager = Bukkit.getServicesManager();
